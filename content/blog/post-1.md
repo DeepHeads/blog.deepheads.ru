@@ -4,7 +4,7 @@ image: "images/post/post1_1.jpg"
 date: 2025-11-17T20:54:45.847Z
 author: "sbryukov"
 tags: ["vlm","slm"]
-categories: ["дроны"]
+categories: ["VLM ASIC"]
 draft: false
 ---
 
